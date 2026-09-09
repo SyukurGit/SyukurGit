@@ -1,48 +1,61 @@
-<!--
-  Muhammad Syukur
-  GitHub Profile README
-  syukur.dev
--->
+<!-- =========================
+     MUHAMMAD SYUKUR
+     GitHub Profile README
+     syukur.dev
+========================= -->
 
 <div align="center">
 
 <img
-  src="./assets/profile-banner.png"
-  alt="Muhammad Syukur"
+  src="https://drive.google.com/uc?export=view&id=1leilSJuvLsuZ4EbGcrrv6OlEOOHFkEGq"
+  alt="Muhammad Syukur GitHub Banner"
   width="100%"
 />
 
-<br/>
+<br/><br/>
 
 # Muhammad Syukur
 
-**Information Technology Graduate**
+### Information Technology Graduate · Backend-oriented Developer
 
-Backend Development · System Integration · Application Systems
+<p>
+  Building and maintaining applications for real operational needs —
+  from institutional systems to active personal projects.
+</p>
 
-Banda Aceh, Indonesia
+<p>
+  <a href="https://syukur.dev">
+    <img
+      src="https://img.shields.io/badge/Portfolio-syukur.dev-111827?style=flat-square&logo=googlechrome&logoColor=white"
+      alt="Portfolio"
+    />
+  </a>
+  &nbsp;
+  <a href="https://github.com/SyukurGit">
+    <img
+      src="https://img.shields.io/badge/GitHub-SyukurGit-181717?style=flat-square&logo=github&logoColor=white"
+      alt="GitHub"
+    />
+  </a>
+</p>
 
-<br/>
-
-<a href="https://syukur.dev"><strong>syukur.dev ↗</strong></a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://github.com/SyukurGit"><strong>GitHub</strong></a>
+<sub>Banda Aceh, Indonesia</sub>
 
 </div>
 
-<br/>
+---
 
-## 01 — Profile
+## About
 
-My experience has largely been shaped by building and maintaining applications used for real operational needs — from institutional systems to active personal projects.
+My experience has largely been shaped by building and maintaining applications used for real operational needs, both in institutional environments and through personal projects.
 
-I mainly work around **backend development, system integration, access control, and application deployment**, while currently expanding my perspective into **Data Analysis**.
+I am particularly interested in the backend side of a system — how **data is managed, services are integrated, access is controlled, and applications remain maintainable in real use**.
 
-> I am particularly interested in how an application works behind the interface — how data moves, services connect, access is controlled, and systems remain maintainable in real use.
+Currently, I continue to deepen my work in **backend development, system integration, and automation**, while expanding my skills in **Data Analysis**.
 
-<br/>
+---
 
-## 02 — Selected Work
+## Selected Work
 
 <table>
 <tr>
@@ -50,11 +63,14 @@ I mainly work around **backend development, system integration, access control, 
 
 ### MoneyBot — Dompet Pintar
 
-<code>ACTIVE PRODUCT</code>
+<img
+  src="https://img.shields.io/badge/ACTIVE-PRODUCT-238636?style=flat-square"
+  alt="Active Product"
+/>
 
-Personal finance application combining a web dashboard, transaction management, reporting, and transaction input through Telegram on a shared backend.
+Personal finance application combining a web dashboard, transaction management, reporting, and Telegram-based transaction input through a shared backend.
 
-**Go · Gin · MySQL · REST API**
+**Go · Gin · REST API · MySQL**
 
 [Case Study ↗](https://syukur.dev/projects/moneybot-dompet-pintar)
 &nbsp;·&nbsp;
@@ -66,11 +82,14 @@ Personal finance application combining a web dashboard, transaction management, 
 
 ### Library Fine & Clearance System
 
-<code>LIVE · CAMPUS SYSTEM</code>
+<img
+  src="https://img.shields.io/badge/LIVE-CAMPUS_SYSTEM-0969DA?style=flat-square"
+  alt="Live Campus System"
+/>
 
-Operational application integrating fine data, payment processing, automated clearance-letter generation, and QR-based verification.
+Operational system integrating fine data, payment processing, automated clearance-letter generation, and QR-based verification.
 
-**Laravel · MySQL · API Integration · Access Control**
+**Laravel · MySQL · REST API · Access Control**
 
 [Case Study ↗](https://syukur.dev/projects/sistem-denda-perpustakaan-uin)
 &nbsp;·&nbsp;
@@ -84,7 +103,10 @@ Operational application integrating fine data, payment processing, automated cle
 
 ### Graduate School Information System
 
-<code>LIVE · CAMPUS SYSTEM</code>
+<img
+  src="https://img.shields.io/badge/LIVE-INSTITUTIONAL_SYSTEM-0969DA?style=flat-square"
+  alt="Live Institutional System"
+/>
 
 Institutional information system with a public portal and multi-role administration interface for the Graduate School of Ar-Raniry State Islamic University.
 
@@ -98,9 +120,12 @@ Institutional information system with a public portal and multi-role administrat
 
 ### Least Privilege & JIT Access
 
-<code>UNDERGRADUATE RESEARCH</code>
+<img
+  src="https://img.shields.io/badge/UNDERGRADUATE-RESEARCH-6E7781?style=flat-square"
+  alt="Undergraduate Research"
+/>
 
-Backend prototype exploring internal access control for sensitive data and operations through RBAC, Least Privilege, and temporary Just-in-Time access.
+Backend prototype exploring internal access control for sensitive data and operations using RBAC, Least Privilege, and temporary Just-in-Time access.
 
 **Go · Gin · MySQL · Docker · RBAC · LP/JIT**
 
@@ -112,9 +137,9 @@ Backend prototype exploring internal access control for sensitive data and opera
 </tr>
 </table>
 
-<br/>
+---
 
-## 03 — Technical Profile
+## Technical Profile
 
 <table>
 <tr>
@@ -132,7 +157,7 @@ API development, authentication, business logic, and application data management
 
 ### System Integration
 
-Connecting applications with external APIs and services as part of operational workflows.
+Integration of external APIs and services into application workflows.
 
 <sub><strong>Applied in:</strong> MoneyBot · Library System</sub>
 
@@ -154,7 +179,7 @@ Authorization, role-based access, and access control for sensitive data and oper
 
 ### Systems & Deployment
 
-Application maintenance, debugging, deployment, server operations, and technical support.
+Application maintenance, debugging, deployment, and operational support.
 
 <sub><strong>Applied in:</strong> ICT Center · MoneyBot · LP/JIT</sub>
 
@@ -162,31 +187,16 @@ Application maintenance, debugging, deployment, server operations, and technical
 </tr>
 </table>
 
-<br/>
+---
 
-## 04 — Stack & Tools
+## Stack & Tools
 
 <div align="center">
 
-<img src="./assets/icons/go.svg" alt="Go" height="38" />
-&nbsp;&nbsp;&nbsp;
-<img src="./assets/icons/php.svg" alt="PHP" height="38" />
-&nbsp;&nbsp;&nbsp;
-<img src="./assets/icons/laravel.svg" alt="Laravel" height="38" />
-&nbsp;&nbsp;&nbsp;
-<img src="./assets/icons/javascript.svg" alt="JavaScript" height="38" />
-&nbsp;&nbsp;&nbsp;
-<img src="./assets/icons/html5.svg" alt="HTML" height="38" />
-&nbsp;&nbsp;&nbsp;
-<img src="./assets/icons/css.svg" alt="CSS" height="38" />
-&nbsp;&nbsp;&nbsp;
-<img src="./assets/icons/mysql.svg" alt="MySQL" height="38" />
-&nbsp;&nbsp;&nbsp;
-<img src="./assets/icons/docker.svg" alt="Docker" height="38" />
-&nbsp;&nbsp;&nbsp;
-<img src="./assets/icons/linux.svg" alt="Linux" height="38" />
-&nbsp;&nbsp;&nbsp;
-<img src="./assets/icons/git.svg" alt="Git" height="38" />
+<img
+  src="https://skillicons.dev/icons?i=go,php,laravel,js,html,css,mysql,docker,linux,git,github,vscode&perline=12"
+  alt="Technology Stack"
+/>
 
 <br/><br/>
 
@@ -202,37 +212,49 @@ Application maintenance, debugging, deployment, server operations, and technical
 
 </div>
 
-<br/>
+---
 
-## 05 — Currently Exploring
-
-<table>
-<tr>
-<td width="100%" valign="top">
+## Currently Exploring
 
 ### Data Analysis
 
-Currently expanding my knowledge in **data processing, exploratory analysis, and data visualization** as a complementary direction to my backend and application-system experience.
+Data processing · exploratory analysis · data visualization
 
-</td>
-</tr>
-</table>
+---
 
-<br/>
-
-## 06 — GitHub Activity
+## GitHub Overview
 
 <div align="center">
 
 <img
-  src="./github-metrics.svg"
-  alt="Muhammad Syukur GitHub Activity"
-  width="100%"
+  src="https://github-stats-extended.vercel.app/api?username=SyukurGit&show_icons=true&hide_border=true&rank_icon=github&theme=transparent"
+  height="170"
+  alt="Muhammad Syukur GitHub Stats"
+/>
+
+<img
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=SyukurGit&layout=compact&hide_border=true&langs_count=6&theme=transparent"
+  height="170"
+  alt="Muhammad Syukur Top Languages"
 />
 
 </div>
 
 <br/>
+
+<div align="center">
+
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=SyukurGit&theme=github-compact&hide_border=true&radius=8"
+  width="100%"
+  alt="Muhammad Syukur Contribution Activity"
+/>
+
+</div>
+
+<sub>
+Language statistics represent the composition of public repositories and are not a measure of proficiency.
+</sub>
 
 ---
 
@@ -240,16 +262,21 @@ Currently expanding my knowledge in **data processing, exploratory analysis, and
 
 ### Let's connect.
 
-Open to exchanging ideas, discussing technology, and exploring relevant collaborations.
+Open to exchanging ideas, discussing technology, and exploring relevant collaborations and opportunities.
 
 <br/>
 
-<strong>
-<a href="https://syukur.dev">syukur.dev</a>
-</strong>
+<a href="https://syukur.dev">
+  <img
+    src="https://img.shields.io/badge/Visit-syukur.dev-111827?style=for-the-badge&logo=googlechrome&logoColor=white"
+    alt="Visit syukur.dev"
+  />
+</a>
 
 <br/><br/>
 
-<sub>Banda Aceh, Indonesia · Muhammad Syukur</sub>
+<sub>
+Banda Aceh, Indonesia · Muhammad Syukur
+</sub>
 
 </div>
