@@ -1,253 +1,101 @@
-<!-- =========================
-     HERO SECTION
-========================= -->
-
-<div align="center">
-
-<img
-src="https://drive.google.com/uc?export=view&id=1leilSJuvLsuZ4EbGcrrv6OlEOOHFkEGq"
-alt="Muhammad Syukur GitHub Banner"
-width="100%"
-/>
-
-<br/>
+<div align="left">
 
 # Muhammad Syukur
 
-### Information Technology Student · Web Developer · Cybersecurity Enthusiast
+**Information Technology Graduate · Backend-oriented Developer**
 
-<p>
-  I build modern web applications, explore system security,
-  and enjoy understanding how technology works behind the scenes.
-</p>
+Banda Aceh, Indonesia
 
-<a href="https://instagram.com/your_username">
-  <img
-    src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"
-    alt="Instagram"
-  />
-</a>
-<a href="https://www.linkedin.com/in/your_username">
-  <img
-    src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"
-    alt="LinkedIn"
-  />
-</a>
-<a href="mailto:your_email@example.com">
-  <img
-    src="https://img.shields.io/badge/Email-1F6FEB?style=flat-square&logo=gmail&logoColor=white"
-    alt="Email"
-  />
-</a>
+I build and maintain applications used for real operational needs, from institutional systems to personal products. My work is primarily centered on backend development, system integration, access control, and application deployment.
+
+[Portfolio](https://syukur.dev) · [Projects](https://syukur.dev/projects)
 
 </div>
 
 ---
 
-## About Me
+## Selected Work
 
-```yaml
-name: Muhammad Syukur
-location: Indonesia
-education: Information Technology
-focus:
-  - Modern Web Development
-  - Backend Engineering
-  - Cybersecurity
-  - Linux and Server Administration
-currently_learning:
-  - Go
-  - Application Security
-  - Cloud Infrastructure
-```
+### MoneyBot — Dompet Pintar
 
-I enjoy transforming ideas into functional applications, experimenting with new technologies, and learning how to build systems that are not only useful, but also secure and maintainable.
+Personal finance application with a web dashboard and Telegram-based transaction flow. Built around a shared backend for transaction management, reporting, account operations, and external service integration.
 
-My current interests include:
+**Go · Gin · MySQL · REST API**
 
-* Building full-stack applications with modern web technologies
-* Developing APIs and backend services
-* Managing Linux servers and application deployments
-* Learning web security and ethical hacking techniques
-* Exploring system architecture and cloud infrastructure
+[Case Study](https://syukur.dev/projects/moneybot-dompet-pintar) · [Repository](https://github.com/SyukurGit/be-moneybot)
 
 ---
 
-## Technology Stack
+### Library Fine & Clearance System
 
-<div align="center">
+Operational system for library fine processing, payment integration, automated clearance-letter generation, and QR-based verification.
 
-### Languages
+**Laravel · MySQL · REST API · Access Control**
 
-<img
-src="https://skillicons.dev/icons?i=go,js,ts,php,py,html,css&perline=7"
-alt="Programming Languages"
-/>
-
-<br/><br/>
-
-### Frameworks and Libraries
-
-<img
-src="https://skillicons.dev/icons?i=react,nextjs,laravel,nodejs&perline=4"
-alt="Frameworks and Libraries"
-/>
-
-<br/><br/>
-
-### Systems and Tools
-
-<img
-src="https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,kali,mysql,vscode&perline=8"
-alt="Systems and Development Tools"
-/>
-
-</div>
+[Case Study](https://syukur.dev/projects/sistem-denda-perpustakaan-uin) · [Repository](https://github.com/SyukurGit/perpus-new)
 
 ---
 
-## What I Build
+### Graduate School Information System
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+Institutional information system with a public portal and multi-role administration interface, developed for the Graduate School of Ar-Raniry State Islamic University.
 
-### Web Applications
+**Laravel · MySQL · Authentication · Multi-role Access**
 
-Responsive and maintainable web applications using React, Next.js, Laravel, JavaScript, and TypeScript.
-
-  </td>
-  <td width="50%" valign="top">
-
-### Backend Systems
-
-REST APIs, authentication systems, database integrations, and backend services using Go, PHP, and Node.js.
-
-  </td>
-  </tr>
-
-  <tr>
-    <td width="50%" valign="top">
-
-### Security Experiments
-
-Learning projects related to web security, vulnerability analysis, Linux security, and ethical hacking.
-
-  </td>
-  <td width="50%" valign="top">
-
-### Server Deployment
-
-Deploying and maintaining applications with Linux, Docker, reverse proxies, databases, and cloud servers.
-
-  </td>
-  </tr>
-</table>
+[Case Study](https://syukur.dev/projects/pascasarjana-uin-ar-raniry)
 
 ---
 
-## Featured Projects
+### Least Privilege & Just-in-Time Access
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+Undergraduate research prototype exploring internal access control for sensitive data and operations using RBAC, Least Privilege, and temporary Just-in-Time access.
 
-### Project Name
+**Go · Gin · MySQL · Docker · RBAC · LP/JIT**
 
-A short explanation describing the purpose of the project, the problem it solves, and its most important feature.
-
-**Tech:** Next.js · TypeScript · Go · MySQL
-
-[View Repository](https://github.com/SyukurGit)
-
-  </td>
-  <td width="50%" valign="top">
-
-### Project Name
-
-A short explanation describing the purpose of the project, the problem it solves, and its most important feature.
-
-**Tech:** Laravel · React · Docker · MySQL
-
-[View Repository](https://github.com/SyukurGit)
-
-  </td>
-  </tr>
-</table>
-
-> Replace the project placeholders above with your two strongest repositories.
+[Research Case Study](https://syukur.dev/projects/lp-jit) · [Repository](https://github.com/SyukurGit/backend-skripsi)
 
 ---
 
-## GitHub Overview
+## Technical Practice
 
-<div align="center">
+**Backend Development**  
+API design, authentication, business logic, and application data management.  
+`Applied in: MoneyBot · Graduate School · Library System · LP/JIT`
 
-<img
-src="https://github-readme-stats.vercel.app/api?username=SyukurGit&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"
-alt="Muhammad Syukur GitHub Statistics"
-height="175"
-/>
+**System Integration**  
+Connecting applications with external APIs and services as part of operational workflows.  
+`Applied in: MoneyBot · Library System`
 
-<img
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyukurGit&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
-alt="Muhammad Syukur Most Used Languages"
-height="175"
-/>
+**Access Control & Security**  
+Authorization, role-based access, and access control for sensitive data and operations.  
+`Applied in: Graduate School · Library System · LP/JIT`
 
-<br/>
-
-<img
-src="https://streak-stats.demolab.com?user=SyukurGit&theme=github-dark-blue&hide_border=true"
-alt="Muhammad Syukur GitHub Streak"
-width="65%"
-/>
-
-</div>
+**Systems & Deployment**  
+Application maintenance, debugging, deployment, and operational support.  
+`Applied in: ICT Center · MoneyBot · LP/JIT`
 
 ---
 
-## Contribution Activity
+## Stack & Tools
 
-<div align="center">
-
-<img
-src="https://github-readme-activity-graph.vercel.app/graph?username=SyukurGit&theme=github-compact&hide_border=true&radius=8"
-alt="Muhammad Syukur Contribution Graph"
-width="100%"
-/>
-
-</div>
+`Laravel` · `Go` · `Gin` · `REST API` · `MySQL` · `Docker` · `Linux` · `Git` · `JavaScript` · `HTML/CSS`
 
 ---
 
-## Current Direction
+## Currently Exploring
 
-```text
-Building scalable web applications
-Improving backend engineering skills
-Learning practical application security
-Exploring Docker and cloud deployment
-Contributing to meaningful open-source projects
-```
+### Data Analysis
+
+Data processing · exploratory analysis · data visualization
 
 ---
 
-## Let's Connect
+## Connect
 
-I am open to discussing technology, collaborating on projects, and exchanging ideas about web development, backend engineering, Linux, and cybersecurity.
+Open to exchanging ideas, discussing technology, and exploring relevant collaborations or opportunities.
 
-<div align="center">
+**[syukur.dev](https://syukur.dev)**
 
-<a href="https://github.com/SyukurGit">
-  <img
-    src="https://img.shields.io/badge/GitHub-SyukurGit-181717?style=for-the-badge&logo=github"
-    alt="GitHub Profile"
-  />
-</a>
+---
 
-<br/><br/>
-
-<sub>Designed and maintained by Muhammad Syukur.</sub>
-
-</div>
+<sub>Banda Aceh, Indonesia · Muhammad Syukur</sub>
