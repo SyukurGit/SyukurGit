@@ -7,9 +7,9 @@
 <div align="center">
 
 <img
-  src="https://drive.google.com/uc?export=view&id=1leilSJuvLsuZ4EbGcrrv6OlEOOHFkEGq"
-  alt="Muhammad Syukur GitHub Banner"
-  width="100%"
+src="https://drive.google.com/uc?export=view&id=1leilSJuvLsuZ4EbGcrrv6OlEOOHFkEGq"
+alt="Muhammad Syukur GitHub Banner"
+width="100%"
 />
 
 <br/><br/>
@@ -64,8 +64,8 @@ Currently, I continue to deepen my work in **backend development, system integra
 ### MoneyBot — Dompet Pintar
 
 <img
-  src="https://img.shields.io/badge/ACTIVE-PRODUCT-238636?style=flat-square"
-  alt="Active Product"
+src="https://img.shields.io/badge/ACTIVE-PRODUCT-238636?style=flat-square"
+alt="Active Product"
 />
 
 Personal finance application combining a web dashboard, transaction management, reporting, and Telegram-based transaction input through a shared backend.
@@ -73,7 +73,7 @@ Personal finance application combining a web dashboard, transaction management, 
 **Go · Gin · REST API · MySQL**
 
 [Case Study ↗](https://syukur.dev/projects/moneybot-dompet-pintar)
-&nbsp;·&nbsp;
+ · 
 [Repository ↗](https://github.com/SyukurGit/be-moneybot)
 
 </td>
@@ -83,8 +83,8 @@ Personal finance application combining a web dashboard, transaction management, 
 ### Library Fine & Clearance System
 
 <img
-  src="https://img.shields.io/badge/LIVE-CAMPUS_SYSTEM-0969DA?style=flat-square"
-  alt="Live Campus System"
+src="https://img.shields.io/badge/LIVE-CAMPUS_SYSTEM-0969DA?style=flat-square"
+alt="Live Campus System"
 />
 
 Operational system integrating fine data, payment processing, automated clearance-letter generation, and QR-based verification.
@@ -92,7 +92,7 @@ Operational system integrating fine data, payment processing, automated clearanc
 **Laravel · MySQL · REST API · Access Control**
 
 [Case Study ↗](https://syukur.dev/projects/sistem-denda-perpustakaan-uin)
-&nbsp;·&nbsp;
+ · 
 [Repository ↗](https://github.com/SyukurGit/perpus-new)
 
 </td>
@@ -104,8 +104,8 @@ Operational system integrating fine data, payment processing, automated clearanc
 ### Graduate School Information System
 
 <img
-  src="https://img.shields.io/badge/LIVE-INSTITUTIONAL_SYSTEM-0969DA?style=flat-square"
-  alt="Live Institutional System"
+src="https://img.shields.io/badge/LIVE-INSTITUTIONAL_SYSTEM-0969DA?style=flat-square"
+alt="Live Institutional System"
 />
 
 Institutional information system with a public portal and multi-role administration interface for the Graduate School of Ar-Raniry State Islamic University.
@@ -121,8 +121,8 @@ Institutional information system with a public portal and multi-role administrat
 ### Least Privilege & JIT Access
 
 <img
-  src="https://img.shields.io/badge/UNDERGRADUATE-RESEARCH-6E7781?style=flat-square"
-  alt="Undergraduate Research"
+src="https://img.shields.io/badge/UNDERGRADUATE-RESEARCH-6E7781?style=flat-square"
+alt="Undergraduate Research"
 />
 
 Backend prototype exploring internal access control for sensitive data and operations using RBAC, Least Privilege, and temporary Just-in-Time access.
@@ -130,7 +130,7 @@ Backend prototype exploring internal access control for sensitive data and opera
 **Go · Gin · MySQL · Docker · RBAC · LP/JIT**
 
 [Research ↗](https://syukur.dev/projects/lp-jit)
-&nbsp;·&nbsp;
+ · 
 [Repository ↗](https://github.com/SyukurGit/backend-skripsi)
 
 </td>
@@ -194,21 +194,17 @@ Application maintenance, debugging, deployment, and operational support.
 <div align="center">
 
 <img
-  src="https://skillicons.dev/icons?i=go,php,laravel,js,html,css,mysql,docker,linux,git,github,vscode&perline=12"
-  alt="Technology Stack"
+src="https://skillicons.dev/icons?i=go,php,laravel,js,html,css,mysql,docker,linux,git,github,vscode&perline=12"
+alt="Technology Stack"
 />
 
 <br/><br/>
 
 <code>Gin</code>
-&nbsp;
-<code>REST API</code>
-&nbsp;
-<code>Authentication</code>
-&nbsp;
-<code>Authorization</code>
-&nbsp;
-<code>RBAC</code>
+  <code>REST API</code>
+  <code>Authentication</code>
+  <code>Authorization</code>
+  <code>RBAC</code>
 
 </div>
 
@@ -226,16 +222,33 @@ Data processing · exploratory analysis · data visualization
 
 <div align="center">
 
+<p>
+  <a href="https://github.com/SyukurGit?tab=repositories">
+    <img
+      src="https://img.shields.io/github/stars/SyukurGit?style=for-the-badge&label=GitHub%20Stars&logo=github&logoColor=white"
+      alt="GitHub Stars"
+    />
+  </a>
+  <a href="https://github.com/SyukurGit?tab=repositories">
+    <img
+      src="https://img.shields.io/badge/Public%20Projects-View%20Repositories-111827?style=for-the-badge&logo=github&logoColor=white"
+      alt="Public Projects"
+    />
+  </a>
+</p>
+
+<br/>
+
 <img
-  src="https://github-stats-extended.vercel.app/api?username=SyukurGit&show_icons=true&hide_border=true&rank_icon=github&theme=transparent"
-  height="170"
-  alt="Muhammad Syukur GitHub Stats"
+src="https://github-stats-extended.vercel.app/api?username=SyukurGit&show_icons=true&hide_border=true&rank_icon=github&theme=transparent"
+height="170"
+alt="Muhammad Syukur GitHub Stats"
 />
 
 <img
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=SyukurGit&layout=compact&hide_border=true&langs_count=6&theme=transparent"
-  height="170"
-  alt="Muhammad Syukur Top Languages"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=SyukurGit&layout=compact&hide_border=true&langs_count=6&theme=transparent"
+height="170"
+alt="Muhammad Syukur Top Languages"
 />
 
 </div>
@@ -244,15 +257,48 @@ Data processing · exploratory analysis · data visualization
 
 <div align="center">
 
+<p>
+  <strong>Contribution Activity</strong>
+</p>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/SyukurGit/SyukurGit/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/SyukurGit/SyukurGit/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    src="https://raw.githubusercontent.com/SyukurGit/SyukurGit/output/github-contribution-grid-snake.svg"
+    width="100%"
+    alt="Muhammad Syukur Contribution Activity"
+  />
+</picture>
+
+</div>
+
+<br/>
+
+<div align="center">
+
 <img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=SyukurGit&theme=github-compact&hide_border=true&radius=8"
-  width="100%"
-  alt="Muhammad Syukur Contribution Activity"
+ src="https://img.shields.io/github/commit-activity/y/SyukurGit/SyukurGit?style=flat-square&label=Profile%20Activity&logo=github&logoColor=white"
+ alt="Profile Activity"
+/>
+
+<img
+ src="https://img.shields.io/github/last-commit/SyukurGit/SyukurGit?style=flat-square&label=Last%20Profile%20Update&logo=github&logoColor=white"
+ alt="Last Profile Update"
 />
 
 </div>
 
+<br/>
+
 <sub>
+GitHub statistics reflect public activity and repository composition.
 Language statistics represent the composition of public repositories and are not a measure of proficiency.
 </sub>
 
