@@ -1,0 +1,294 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" fill="none" role="img" aria-label="Muhammad Syukur — Backend and Full-Stack Software Engineer">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="860" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F6FA"/>
+    </linearGradient>
+
+    <linearGradient id="fadeMaskGrad" x1="428" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+
+    <clipPath id="canvasClip">
+      <rect x="1" y="1" width="858" height="298" rx="19"/>
+    </clipPath>
+
+    <clipPath id="stageChromeClip">
+      <rect x="464.5" y="26.5" width="359" height="247" rx="15.5"/>
+    </clipPath>
+
+    <mask id="gridFade">
+      <rect x="428" y="1" width="431" height="298" fill="url(#fadeMaskGrad)"/>
+    </mask>
+
+    <filter id="cardShadow" x="-12%" y="-12%" width="124%" height="134%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+
+    <filter id="nodeShadow" x="-12%" y="-16%" width="124%" height="145%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3.5" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+
+    <filter id="coreShadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#1D4ED8" flood-opacity="0.10"/>
+    </filter>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace; }
+
+      @keyframes ping {
+        0% { transform: scale(1); opacity: 0.7; }
+        70%, 100% { transform: scale(2.4); opacity: 0; }
+      }
+
+      @keyframes pulseIn {
+        0% { stroke-dashoffset: 38; opacity: 0; }
+        6% { opacity: 1; }
+        42% { stroke-dashoffset: -100; opacity: 1; }
+        46%, 100% { stroke-dashoffset: -100; opacity: 0; }
+      }
+
+      @keyframes pulseOut {
+        0%, 38% { stroke-dashoffset: 38; opacity: 0; }
+        44% { opacity: 1; }
+        82% { stroke-dashoffset: -100; opacity: 1; }
+        86%, 100% { stroke-dashoffset: -100; opacity: 0; }
+      }
+
+      @keyframes corePulse {
+        0%, 56% { opacity: 0; }
+        76% { opacity: 1; }
+        96%, 100% { opacity: 0; }
+      }
+
+      @keyframes ackPulse {
+        0%, 74% { opacity: 0.4; }
+        84% { opacity: 1; }
+        98%, 100% { opacity: 0.4; }
+      }
+
+      .pulse-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: ping 2.4s cubic-bezier(0.23, 1, 0.32, 1) infinite;
+      }
+
+      .wire-pulse {
+        stroke-dasharray: 36 120;
+        stroke-linecap: round;
+      }
+      .pulse-in-a { animation: pulseIn 3.2s linear infinite -0.6s; }
+      .pulse-in-b { animation: pulseIn 3.2s linear infinite -2.2s; }
+      .pulse-out-a { animation: pulseOut 3.2s linear infinite -0.6s; }
+      .pulse-out-b { animation: pulseOut 3.2s linear infinite -2.2s; }
+
+      .core-pulse { animation: corePulse 1.6s ease-out infinite -0.6s; }
+      .ack-a { animation: ackPulse 3.2s ease-out infinite -0.6s; }
+      .ack-b { animation: ackPulse 3.2s ease-out infinite -2.2s; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-ring {
+          animation: none;
+          opacity: 0.25;
+          transform: scale(1.6);
+        }
+        .wire-pulse {
+          animation: none;
+          stroke-dasharray: none;
+          opacity: 0.35;
+        }
+        .core-pulse {
+          animation: none;
+          opacity: 0.45;
+        }
+        .ack-a, .ack-b {
+          animation: none;
+          opacity: 0.9;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Bright Swiss Studio Canvas -->
+  <rect x="0.5" y="0.5" width="859" height="299" rx="20" fill="url(#studioBg)" stroke="#DCE2EC" stroke-width="1"/>
+  <line x1="22" y1="1.5" x2="838" y2="1.5" stroke="#FFFFFF" stroke-width="1"/>
+
+  <!-- Subtle Architectural Hairline Grid on Right Stage Half -->
+  <g clip-path="url(#canvasClip)">
+    <g mask="url(#gridFade)" stroke="#E2E8F0" stroke-width="1" stroke-opacity="0.58">
+      <line x1="432" y1="1" x2="432" y2="299"/>
+      <line x1="456" y1="1" x2="456" y2="299"/>
+      <line x1="480" y1="1" x2="480" y2="299"/>
+      <line x1="504" y1="1" x2="504" y2="299"/>
+      <line x1="528" y1="1" x2="528" y2="299"/>
+      <line x1="552" y1="1" x2="552" y2="299"/>
+      <line x1="576" y1="1" x2="576" y2="299"/>
+      <line x1="600" y1="1" x2="600" y2="299"/>
+      <line x1="624" y1="1" x2="624" y2="299"/>
+      <line x1="648" y1="1" x2="648" y2="299"/>
+      <line x1="672" y1="1" x2="672" y2="299"/>
+      <line x1="696" y1="1" x2="696" y2="299"/>
+      <line x1="720" y1="1" x2="720" y2="299"/>
+      <line x1="744" y1="1" x2="744" y2="299"/>
+      <line x1="768" y1="1" x2="768" y2="299"/>
+      <line x1="792" y1="1" x2="792" y2="299"/>
+      <line x1="816" y1="1" x2="816" y2="299"/>
+      <line x1="840" y1="1" x2="840" y2="299"/>
+
+      <line x1="428" y1="24" x2="859" y2="24"/>
+      <line x1="428" y1="48" x2="859" y2="48"/>
+      <line x1="428" y1="72" x2="859" y2="72"/>
+      <line x1="428" y1="96" x2="859" y2="96"/>
+      <line x1="428" y1="120" x2="859" y2="120"/>
+      <line x1="428" y1="144" x2="859" y2="144"/>
+      <line x1="428" y1="168" x2="859" y2="168"/>
+      <line x1="428" y1="192" x2="859" y2="192"/>
+      <line x1="428" y1="216" x2="859" y2="216"/>
+      <line x1="428" y1="240" x2="859" y2="240"/>
+      <line x1="428" y1="264" x2="859" y2="264"/>
+      <line x1="428" y1="288" x2="859" y2="288"/>
+    </g>
+  </g>
+
+  <!-- Left Editorial Column -->
+  <g>
+    <rect x="40" y="34" width="248" height="26" rx="13" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#nodeShadow)"/>
+    <circle cx="55" cy="47" r="3.3" fill="#10B981" class="pulse-ring"/>
+    <circle cx="55" cy="47" r="3.3" fill="#10B981"/>
+    <text x="67" y="51" class="sans" font-size="11.5" font-weight="600" fill="#334155">Banda Aceh, ID · Production Systems</text>
+  </g>
+
+  <g>
+    <text x="40" y="102" class="sans" font-size="37" font-weight="800" fill="#0F172A" letter-spacing="-1.2">Muhammad Syukur</text>
+    <text x="40" y="132" class="sans" font-size="16.5" font-weight="600" fill="#1D4ED8" letter-spacing="-0.25">Backend &amp; Full-Stack Software Engineer</text>
+  </g>
+
+  <g>
+    <text x="40" y="162" class="sans" font-size="13.5" font-weight="400" fill="#475569">Engineering production APIs, payment workflows,</text>
+    <text x="40" y="183" class="sans" font-size="13.5" font-weight="400" fill="#475569">automated documents, and layered access control.</text>
+
+    <!-- 5 Crisp Stack Keycaps -->
+    <g filter="url(#nodeShadow)">
+      <rect x="40" y="214" width="52" height="30" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="53" cy="229" r="2.6" fill="#00ADD8"/>
+      <text x="61" y="233" class="sans" font-size="12" font-weight="600" fill="#1E293B">Go</text>
+
+      <rect x="99" y="214" width="74" height="30" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="112" cy="229" r="2.6" fill="#EF4444"/>
+      <text x="120" y="233" class="sans" font-size="12" font-weight="600" fill="#1E293B">Laravel</text>
+
+      <rect x="180" y="214" width="92" height="30" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="193" cy="229" r="2.6" fill="#2563EB"/>
+      <text x="201" y="233" class="sans" font-size="12" font-weight="600" fill="#1E293B">TypeScript</text>
+
+      <rect x="279" y="214" width="70" height="30" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="292" cy="229" r="2.6" fill="#0F766E"/>
+      <text x="300" y="233" class="sans" font-size="12" font-weight="600" fill="#1E293B">MySQL</text>
+
+      <rect x="356" y="214" width="72" height="30" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="369" cy="229" r="2.6" fill="#0284C7"/>
+      <text x="377" y="233" class="sans" font-size="12" font-weight="600" fill="#1E293B">Docker</text>
+    </g>
+
+    <text x="40" y="272" class="sans" font-size="11" font-weight="500" fill="#64748B">S.Kom. · UIN Ar-Raniry (GPA 3.64)  ·  IBM Full Stack Certified</text>
+  </g>
+
+  <!-- Right Elevated Live Systems Architecture Stage -->
+  <g>
+    <rect x="464" y="26" width="360" height="248" rx="16" fill="#FFFFFF" stroke="#DCE2EC" stroke-width="1" filter="url(#cardShadow)"/>
+
+    <!-- Window Chrome Header -->
+    <g clip-path="url(#stageChromeClip)">
+      <rect x="464" y="26" width="360" height="32" fill="#F8FAFC"/>
+      <line x1="464" y1="58" x2="824" y2="58" stroke="#E2E8F0" stroke-width="1"/>
+    </g>
+    <circle cx="482" cy="42" r="3.8" fill="#FF5F56"/>
+    <circle cx="495" cy="42" r="3.8" fill="#FFBD2E"/>
+    <circle cx="508" cy="42" r="3.8" fill="#27C93F"/>
+    <text x="524" y="45.5" class="mono" font-size="10.5" font-weight="500" fill="#64748B">systems-flow.live</text>
+
+    <rect x="746" y="33" width="64" height="18" rx="9" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+    <circle cx="757" cy="42" r="2.5" fill="#10B981" class="pulse-ring"/>
+    <circle cx="757" cy="42" r="2.5" fill="#10B981"/>
+    <text x="765" y="45.2" class="mono" font-size="9.5" font-weight="700" fill="#047857">200 OK</text>
+
+    <!-- Orthogonal Pipeline Rails + Luminous Cobalt Signal Pulses -->
+    <g fill="none">
+      <!-- Static Base Rails -->
+      <path d="M 556 110 L 556 118 Q 556 124 562 124 L 590 124 Q 596 124 596 130 L 596 138" stroke="#CBD5E1" stroke-width="1.5"/>
+      <path d="M 732 110 L 732 118 Q 732 124 726 124 L 698 124 Q 692 124 692 130 L 692 138" stroke="#CBD5E1" stroke-width="1.5"/>
+      <path d="M 596 184 L 596 193 Q 596 199 590 199 L 562 199 Q 556 199 556 205 L 556 214" stroke="#CBD5E1" stroke-width="1.5"/>
+      <path d="M 692 184 L 692 193 Q 692 199 698 199 L 726 199 Q 732 199 732 205 L 732 214" stroke="#CBD5E1" stroke-width="1.5"/>
+
+      <!-- Soft Tracer Halo -->
+      <path d="M 556 110 L 556 118 Q 556 124 562 124 L 590 124 Q 596 124 596 130 L 596 138" pathLength="100" stroke="#60A5FA" stroke-width="4.5" stroke-opacity="0.35" class="wire-pulse pulse-in-a"/>
+      <path d="M 732 110 L 732 118 Q 732 124 726 124 L 698 124 Q 692 124 692 130 L 692 138" pathLength="100" stroke="#60A5FA" stroke-width="4.5" stroke-opacity="0.35" class="wire-pulse pulse-in-b"/>
+      <path d="M 596 184 L 596 193 Q 596 199 590 199 L 562 199 Q 556 199 556 205 L 556 214" pathLength="100" stroke="#60A5FA" stroke-width="4.5" stroke-opacity="0.35" class="wire-pulse pulse-out-a"/>
+      <path d="M 692 184 L 692 193 Q 692 199 698 199 L 726 199 Q 732 199 732 205 L 732 214" pathLength="100" stroke="#60A5FA" stroke-width="4.5" stroke-opacity="0.35" class="wire-pulse pulse-out-b"/>
+
+      <!-- Razor-Sharp Cobalt Core Signal -->
+      <path d="M 556 110 L 556 118 Q 556 124 562 124 L 590 124 Q 596 124 596 130 L 596 138" pathLength="100" stroke="#2563EB" stroke-width="2.2" class="wire-pulse pulse-in-a"/>
+      <path d="M 732 110 L 732 118 Q 732 124 726 124 L 698 124 Q 692 124 692 130 L 692 138" pathLength="100" stroke="#2563EB" stroke-width="2.2" class="wire-pulse pulse-in-b"/>
+      <path d="M 596 184 L 596 193 Q 596 199 590 199 L 562 199 Q 556 199 556 205 L 556 214" pathLength="100" stroke="#2563EB" stroke-width="2.2" class="wire-pulse pulse-out-a"/>
+      <path d="M 692 184 L 692 193 Q 692 199 698 199 L 726 199 Q 732 199 732 205 L 732 214" pathLength="100" stroke="#2563EB" stroke-width="2.2" class="wire-pulse pulse-out-b"/>
+    </g>
+
+    <!-- Tier 1: Ingress Nodes -->
+    <g filter="url(#nodeShadow)">
+      <rect x="484" y="74" width="144" height="36" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <rect x="492" y="82" width="20" height="20" rx="6" fill="#EFF6FF"/>
+      <g transform="translate(496 86)" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <circle cx="6" cy="6" r="4.5"/>
+        <ellipse cx="6" cy="6" rx="2.1" ry="4.5"/>
+        <line x1="1.6" y1="6" x2="10.4" y2="6"/>
+      </g>
+      <text x="519" y="96" class="sans" font-size="11.5" font-weight="600" fill="#0F172A">Web · Next.js</text>
+
+      <rect x="660" y="74" width="144" height="36" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <rect x="668" y="82" width="20" height="20" rx="6" fill="#F0F9FF"/>
+      <g transform="translate(672 86)" stroke="#0284C7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M10.8 1.4 5.5 6.7"/>
+        <path d="M10.8 1.4 7.4 10.6 5.5 6.7 1.6 4.8Z"/>
+      </g>
+      <text x="695" y="96" class="sans" font-size="11.5" font-weight="600" fill="#0F172A">Telegram · API</text>
+    </g>
+
+    <!-- Tier 2: Core Backend & Security Layer -->
+    <g filter="url(#coreShadow)">
+      <rect x="500" y="138" width="288" height="46" rx="12" fill="#F8FAFF" stroke="#BFDBFE" stroke-width="1"/>
+      <rect x="512" y="148" width="26" height="26" rx="7" fill="#2563EB"/>
+      <g transform="translate(518 154)" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M7 1.2 2.2 3.2v3.6c0 3 2 5.4 4.8 6.2 2.8-.8 4.8-3.2 4.8-6.2V3.2L7 1.2z"/>
+        <path d="m4.9 7.1 1.4 1.4 2.9-2.9"/>
+      </g>
+      <text x="548" y="157" class="sans" font-size="12" font-weight="700" fill="#0F172A">RBAC · JIT Access Control</text>
+      <text x="548" y="173" class="mono" font-size="10" font-weight="500" fill="#475569">Go · Gin · Laravel 11 · Octane</text>
+    </g>
+    <rect x="500" y="138" width="288" height="46" rx="12" fill="none" stroke="#2563EB" stroke-width="1.75" class="core-pulse"/>
+
+    <!-- Tier 3: Persistent & Document Outputs -->
+    <g filter="url(#nodeShadow)">
+      <rect x="484" y="214" width="144" height="36" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <rect x="492" y="222" width="20" height="20" rx="6" fill="#ECFDF5"/>
+      <g transform="translate(496 226)" stroke="#059669" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <ellipse cx="6" cy="2.6" rx="4" ry="1.5"/>
+        <path d="M2 2.6v3.4c0 .8 1.8 1.5 4 1.5s4-.7 4-1.5V2.6"/>
+        <path d="M2 6v3.4c0 .8 1.8 1.5 4 1.5s4-.7 4-1.5V6"/>
+      </g>
+      <text x="519" y="236" class="sans" font-size="11.5" font-weight="600" fill="#0F172A">MySQL · Audit</text>
+      <circle cx="616" cy="232" r="2.8" fill="#10B981" class="ack-a"/>
+
+      <rect x="660" y="214" width="144" height="36" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <rect x="668" y="222" width="20" height="20" rx="6" fill="#FFFBEB"/>
+      <g transform="translate(672 226)" stroke="#D97706" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M7.2 1.2H3.4a1 1 0 0 0-1 1v7.6a1 1 0 0 0 1 1h5.2a1 1 0 0 0 1-1V4Z"/>
+        <path d="M7.2 1.2V4H9.6"/>
+        <path d="m4.5 7.2 1.1 1.1 2.2-2.2"/>
+      </g>
+      <text x="695" y="236" class="sans" font-size="11.5" font-weight="600" fill="#0F172A">Payment · PDF</text>
+      <circle cx="792" cy="232" r="2.8" fill="#10B981" class="ack-b"/>
+    </g>
+  </g>
+</svg>

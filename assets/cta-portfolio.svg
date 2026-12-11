@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="40" viewBox="0 0 228 40" fill="none" role="img" aria-label="Visit Portfolio at syukur.dev">
+  <defs>
+    <linearGradient id="cobaltBtn" x1="0" y1="0" x2="0" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="227" height="39" rx="19.5" fill="url(#cobaltBtn)" stroke="#1D4ED8" stroke-width="1"/>
+  <line x1="20" y1="1.5" x2="208" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1"/>
+
+  <g transform="translate(17 13)" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="7" cy="7" r="5.5"/>
+    <ellipse cx="7" cy="7" rx="2.5" ry="5.5"/>
+    <line x1="1.7" y1="7" x2="12.3" y2="7"/>
+  </g>
+
+  <text x="38" y="24.5" class="sans" font-size="12.5" font-weight="600" fill="#FFFFFF" letter-spacing="-0.1">Visit Portfolio · syukur.dev</text>
+
+  <g transform="translate(202 14.5)" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M2.5 8.5 8.5 2.5"/>
+    <path d="M3.5 2.5h5v5"/>
+  </g>
+</svg>

@@ -1,28 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img src="./assets/header-light.svg" width="100%" alt="Muhammad Syukur — Backend and Full-Stack Software Engineer" />
-</picture>
+<img src="./assets/banner.svg" width="100%" alt="Muhammad Syukur — Backend and Full-Stack Software Engineer" />
 
-<br/><br/>
-
-<p>
-  <a href="https://syukur.dev/en">syukur.dev</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/mhdsyukur">LinkedIn</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:syukurkursyu@gmail.com">Email</a>
+<p align="center">
+  <a href="https://syukur.dev/en"><img src="./assets/cta-portfolio.svg" height="40" alt="Visit Portfolio · syukur.dev" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/mhdsyukur"><img src="./assets/cta-linkedin.svg" height="40" alt="LinkedIn Profile" /></a>&nbsp;&nbsp;<a href="mailto:syukurkursyu@gmail.com"><img src="./assets/cta-email.svg" height="40" alt="Contact Email" /></a>
 </p>
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
-  <img src="./assets/activity-light.svg" width="100%" alt="Muhammad Syukur — Activity, Production Systems, Security Research, Credentials" />
-</picture>
+<img src="./assets/activity.svg" width="100%" alt="Muhammad Syukur — Engineering Metrics and Credentials" />
 
 </div>
 
@@ -160,5 +144,5 @@ Institutional academic portal and multi-role administration panel managing study
 ---
 
 <p align="center">
-  <sub>Banda Aceh, Indonesia · <a href="https://syukur.dev/en">syukur.dev</a> · <a href="https://www.linkedin.com/in/mhdsyukur">LinkedIn</a> · <a href="mailto:syukurkursyu@gmail.com">syukurkursyu@gmail.com</a></sub>
+  <sub>Muhammad Syukur · Banda Aceh, Indonesia · syukurkursyu@gmail.com</sub>
 </p>
