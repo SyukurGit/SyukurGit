@@ -21,7 +21,7 @@
     <rect x="0.5" y="1" width="287" height="126" rx="12" fill="#0F1923" stroke="#233B4D" stroke-width="1"/>
     <rect x="20" y="1" width="44" height="2.5" rx="1.2" fill="#5FA8CC"/>
     <text x="20" y="30" class="mono" font-size="10.5" font-weight="700" fill="#7CC0DF" letter-spacing="0.8">GITHUB ACTIVITY · 12 MO</text>
-    <text x="20" y="74" class="sans" font-size="31" font-weight="800" fill="#F0F6FC" letter-spacing="-0.8">1,752</text>
+    <text x="20" y="74" class="sans" font-size="31" font-weight="800" fill="#F0F6FC" letter-spacing="-0.8">1,754</text>
     <g>
       <rect x="162" y="48" width="6" height="28" rx="2" fill="#5FA8CC" class="spark-bar" style="animation-delay:0.0s"/>
       <rect x="171" y="48" width="6" height="28" rx="2" fill="#5FA8CC" class="spark-bar" style="animation-delay:0.14s"/>
@@ -36,7 +36,7 @@
       <rect x="252" y="72" width="6" height="4" rx="2" fill="#1E3A4D" class="spark-bar" style="animation-delay:1.4s"/>
       <rect x="261" y="66" width="6" height="10" rx="2" fill="#1E3A4D" class="spark-bar" style="animation-delay:1.54s"/>
     </g>
-    <text x="20" y="106" class="sans" font-size="12" font-weight="500" fill="#8B949E">1,714 commits · 32 original public repos</text>
+    <text x="20" y="106" class="sans" font-size="12" font-weight="500" fill="#8B949E">1,716 commits · 32 original public repos</text>
   </g>
 
   <!-- Card 2: Production Systems -->
