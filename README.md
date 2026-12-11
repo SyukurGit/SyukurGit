@@ -163,9 +163,9 @@ Public institutional portal and multi-role administration panel managing study p
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,php,laravel,nodejs,express,py,ts,js,nextjs,tailwind,mysql,docker,linux,git,githubactions&perline=15&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,php,laravel,nodejs,express,py,ts,js,nextjs,tailwind,mysql,docker,linux,git,githubactions&perline=15&theme=light" />
-  <img src="https://skillicons.dev/icons?i=go,php,laravel,nodejs,express,py,ts,js,nextjs,tailwind,mysql,docker,linux,git,githubactions&perline=15&theme=light" alt="Technology Stack" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Cphp%2Claravel%2Cnodejs%2Cexpress%2Cpy%2Cts%2Cjs%2Cnextjs%2Ctailwind%2Cmysql%2Cdocker%2Clinux%2Cgit%2Cgithubactions&perline=15&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go%2Cphp%2Claravel%2Cnodejs%2Cexpress%2Cpy%2Cts%2Cjs%2Cnextjs%2Ctailwind%2Cmysql%2Cdocker%2Clinux%2Cgit%2Cgithubactions&perline=15&theme=light" />
+  <img src="https://skillicons.dev/icons?i=go%2Cphp%2Claravel%2Cnodejs%2Cexpress%2Cpy%2Cts%2Cjs%2Cnextjs%2Ctailwind%2Cmysql%2Cdocker%2Clinux%2Cgit%2Cgithubactions&perline=15&theme=light" alt="Technology Stack" />
 </picture>
 
 </div>
