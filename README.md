@@ -325,6 +325,13 @@ Open to exchanging ideas, discussing technology, and exploring relevant collabor
     alt="Visit syukur.dev"
   />
 </a>
+&nbsp;
+<a href="https://www.linkedin.com/in/mhdsyukur">
+  <img
+    src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+    alt="Connect on LinkedIn"
+  />
+</a>
 
 <br/><br/>
 
