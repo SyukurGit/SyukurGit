@@ -11,7 +11,7 @@
   <line x1="600" y1="18" x2="600" y2="66" stroke="#2C2C2E" stroke-width="1"/>
   <line x1="900" y1="18" x2="900" y2="66" stroke="#2C2C2E" stroke-width="1"/>
 
-  <text x="150" y="42" class="sf" font-size="24" font-weight="700" fill="#F5F5F7" letter-spacing="-0.6" text-anchor="middle">1,755</text>
+  <text x="150" y="42" class="sf" font-size="24" font-weight="700" fill="#F5F5F7" letter-spacing="-0.6" text-anchor="middle">1,756</text>
   <text x="150" y="63" class="sf" font-size="12.5" font-weight="400" fill="#86868B" text-anchor="middle">Contributions in the last year</text>
 
   <text x="450" y="42" class="sf" font-size="24" font-weight="700" fill="#F5F5F7" letter-spacing="-0.6" text-anchor="middle">3</text>
