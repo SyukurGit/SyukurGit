@@ -201,7 +201,7 @@ Application maintenance, debugging, deployment, and operational support.
 <div align="center">
 
 <img
-src="https://skillicons.dev/icons?i=go,php,laravel,js,html,css,mysql,docker,linux,git,github,vscode&perline=12"
+src="https://skillicons.dev/icons?i=go,php,laravel,js,ts,tailwind,nodejs,html,css,mysql,docker,linux,git,github,vscode&perline=15"
 alt="Technology Stack"
 />
 
