@@ -1,0 +1,59 @@
+name: Profile Automation
+
+on:
+  schedule:
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/profile-automation.yml"
+      - "scripts/generate_metrics.py"
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate custom-palette contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: SyukurGit
+          outputs: |
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_dots=#eef2f5,#dce7ec,#84b3c9,#2f6b8a,#112a3a&color_snake=#112a3a
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_dots=#161b22,#162633,#1f465e,#2f6b8a,#5fa8cc&color_snake=#34d399
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Refresh dynamic engineering metrics SVGs
+        run: python3 scripts/generate_metrics.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit updated metrics SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet assets/metrics-dark.svg assets/metrics-light.svg; then
+            git add assets/metrics-dark.svg assets/metrics-light.svg
+            git commit -m "chore: refresh profile metrics [skip ci]"
+            git push
+          else
+            echo "Metrics SVGs are already up to date."
+          fi

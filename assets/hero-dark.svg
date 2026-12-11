@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none" role="img" aria-label="Muhammad Syukur — Backend and Full-Stack Systems Engineer">
+  <defs>
+    <linearGradient id="bg-grad-d" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#0F1923"/>
+      <stop offset="100%" stop-color="#112230"/>
+    </linearGradient>
+    <radialGradient id="glow-d" cx="0.82" cy="0.22" r="0.55">
+      <stop offset="0%" stop-color="#2F6B8A" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#1A3A4D" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dot-grid-d" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#2F6B8A" fill-opacity="0.22"/>
+    </pattern>
+    <linearGradient id="accent-line-d" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2F6B8A" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#5FA8CC" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#34D399" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#2F6B8A" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card-clip-d">
+      <rect x="0.5" y="0.5" width="1199" height="299" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes pulseRing {
+        0% { transform: scale(0.95); opacity: 0.75; }
+        70% { transform: scale(1.75); opacity: 0; }
+        100% { transform: scale(1.75); opacity: 0; }
+      }
+      @keyframes flowLine {
+        from { stroke-dashoffset: 24; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes nodeGlow {
+        0%, 100% { stroke-opacity: 0.45; }
+        50% { stroke-opacity: 0.95; }
+      }
+      @keyframes packetDrop1 {
+        0% { transform: translateY(0px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateY(16px); opacity: 0; }
+      }
+      @keyframes packetDrop2 {
+        0%, 35% { transform: translateY(0px); opacity: 0; }
+        50% { opacity: 1; }
+        90% { opacity: 1; }
+        100% { transform: translateY(16px); opacity: 0; }
+      }
+      @keyframes subtleSweep {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.9; }
+      }
+      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .flow-line { stroke-dasharray: 4 4; animation: flowLine 1.4s linear infinite; }
+      .guard-box { animation: nodeGlow 3.6s ease-in-out infinite; }
+      .pkt-1 { animation: packetDrop1 2.8s ease-in-out infinite; }
+      .pkt-2 { animation: packetDrop2 2.8s ease-in-out infinite; }
+      .top-accent { animation: subtleSweep 4.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip-d)">
+    <rect x="0" y="0" width="1200" height="300" fill="url(#bg-grad-d)"/>
+    <rect x="0" y="0" width="1200" height="300" fill="url(#dot-grid-d)"/>
+    <rect x="0" y="0" width="1200" height="300" fill="url(#glow-d)"/>
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#accent-line-d)" class="top-accent"/>
+
+    <!-- Left Column: Identity & Positioning (x=52..650) -->
+    <rect x="52" y="42" width="44" height="44" rx="11" fill="#112A3A" stroke="#5FA8CC" stroke-opacity="0.55" stroke-width="1.2"/>
+    <g transform="translate(52, 42) scale(0.6875)">
+      <path fill="#FFFFFF" d="M14 43V21h5.8l6.4 10.6L32.6 21h5.8v22h-5.1V29.5l-7.1 11.1-7.1-11.1V43H14Zm28.1 0v-4.5c1.8.6 3.5.9 5.1.9 1.7 0 2.6-.5 2.6-1.5 0-.5-.2-.9-.7-1.2-.5-.3-1.5-.7-3-1.2-3.1-1-4.7-2.8-4.7-5.4 0-1.9.7-3.5 2.2-4.6 1.5-1.1 3.5-1.7 6-1.7 1.5 0 3 .2 4.4.6v4.3a14 14 0 0 0-4.3-.7c-1.8 0-2.7.5-2.7 1.5 0 .5.2.9.7 1.2.5.3 1.5.7 3 1.2 3.1 1 4.7 2.8 4.7 5.3 0 2-.8 3.6-2.3 4.8-1.5 1.1-3.6 1.7-6.2 1.7-1.8 0-3.4-.2-4.8-.7Z"/>
+    </g>
+
+    <!-- Location & Venture Pill -->
+    <rect x="110" y="50" width="382" height="28" rx="7" fill="#13222F" stroke="#233B4D" stroke-width="1"/>
+    <text x="124" y="68" class="mono" font-size="11.5" font-weight="600" fill="#7CC0DF" letter-spacing="0.7">BANDA ACEH, ID · UTC+7 · FOUNDER @ A76LABS</text>
+
+    <!-- Primary Heading -->
+    <text x="52" y="136" class="sans" font-size="40" font-weight="800" fill="#F0F6FC" letter-spacing="-0.8">Muhammad Syukur</text>
+
+    <!-- Role Subtitle -->
+    <text x="52" y="170" class="sans" font-size="18.5" font-weight="600" fill="#5FA8CC">Backend &amp; Full-Stack Systems Engineer</text>
+
+    <!-- Crisp Focus Line -->
+    <text x="52" y="200" class="sans" font-size="14" font-weight="400" fill="#94A3B8">Production web systems, layered access control, and multi-channel products.</text>
+
+    <!-- Availability Status Pill -->
+    <rect x="52" y="224" width="424" height="34" rx="17" fill="#11202C" stroke="#233B4D" stroke-width="1"/>
+    <circle cx="73" cy="241" r="4.5" fill="#34D399" fill-opacity="0.35" class="pulse-ring"/>
+    <circle cx="73" cy="241" r="4" fill="#34D399"/>
+    <text x="88" y="245.5" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Open to Engineering Roles &amp; Technical Collaborations</text>
+
+    <!-- Right Column: Architectural Production Flow Card (x=688..1148, width=460) -->
+    <rect x="688" y="30" width="460" height="240" rx="14" fill="#0F1924" fill-opacity="0.92" stroke="#233B4D" stroke-width="1.2"/>
+
+    <!-- Panel Titlebar -->
+    <circle cx="708" cy="49" r="3.5" fill="#334E63"/>
+    <circle cx="721" cy="49" r="3.5" fill="#334E63"/>
+    <circle cx="734" cy="49" r="3.5" fill="#334E63"/>
+    <text x="750" y="53" class="mono" font-size="10.5" font-weight="700" fill="#8B949E" letter-spacing="1.1">SYSTEM ARCHITECTURE</text>
+    <rect x="1074" y="39" width="56" height="20" rx="5" fill="#102C24" stroke="#34D399" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="1102" y="52.5" class="mono" font-size="10" font-weight="700" fill="#34D399" text-anchor="middle">PROD</text>
+    <line x1="688" y1="68" x2="1148" y2="68" stroke="#1E3243" stroke-width="1"/>
+
+    <!-- Node 01: Client Channels (x=710..1126, width=416) -->
+    <rect x="710" y="84" width="416" height="44" rx="8" fill="#13222F" stroke="#233B4D" stroke-width="1"/>
+    <rect x="722" y="96" width="22" height="20" rx="5" fill="#1A3A4D"/>
+    <text x="733" y="109.5" class="mono" font-size="10" font-weight="700" fill="#7CC0DF" text-anchor="middle">01</text>
+    <text x="754" y="102" class="mono" font-size="10" font-weight="700" fill="#7CC0DF" letter-spacing="0.6">CLIENT CHANNELS</text>
+    <text x="754" y="118.5" class="sans" font-size="12" font-weight="600" fill="#E6EDF3">Next.js · Telegram Bot · Portals</text>
+    <rect x="1040" y="96" width="74" height="20" rx="4" fill="#0D1720" stroke="#233B4D" stroke-width="0.8"/>
+    <text x="1077" y="109.5" class="mono" font-size="9.5" font-weight="600" fill="#8B949E" text-anchor="middle">HTTPS / API</text>
+
+    <!-- Connector 1 -->
+    <line x1="918" y1="128" x2="918" y2="148" stroke="#1E3243" stroke-width="2"/>
+    <line x1="918" y1="128" x2="918" y2="148" stroke="#5FA8CC" stroke-width="1.6" class="flow-line"/>
+    <circle cx="918" cy="130" r="2.5" fill="#5FA8CC" class="pkt-1"/>
+
+    <!-- Node 02: Core Backend & Access Guard (Highlighted) -->
+    <rect x="710" y="148" width="416" height="44" rx="8" fill="#14293A" stroke="#5FA8CC" stroke-width="1.2" class="guard-box"/>
+    <rect x="722" y="160" width="22" height="20" rx="5" fill="#2F6B8A"/>
+    <text x="733" y="173.5" class="mono" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">02</text>
+    <text x="754" y="166" class="mono" font-size="10" font-weight="700" fill="#7CC0DF" letter-spacing="0.6">BACKEND &amp; ACCESS GUARD</text>
+    <text x="754" y="182.5" class="sans" font-size="12" font-weight="600" fill="#F0F6FC">Go (Gin) · Laravel · RBAC · LP / JIT</text>
+    <rect x="1040" y="160" width="74" height="20" rx="4" fill="#0F2633" stroke="#2F6B8A" stroke-width="0.8"/>
+    <text x="1077" y="173.5" class="mono" font-size="9.5" font-weight="700" fill="#7CC0DF" text-anchor="middle">JWT / SSO</text>
+
+    <!-- Connector 2 -->
+    <line x1="918" y1="192" x2="918" y2="212" stroke="#1E3243" stroke-width="2"/>
+    <line x1="918" y1="192" x2="918" y2="212" stroke="#34D399" stroke-width="1.6" class="flow-line"/>
+    <circle cx="918" cy="194" r="2.5" fill="#34D399" class="pkt-2"/>
+
+    <!-- Node 03: Persistence & Verification -->
+    <rect x="710" y="212" width="416" height="44" rx="8" fill="#13222F" stroke="#233B4D" stroke-width="1"/>
+    <rect x="722" y="224" width="22" height="20" rx="5" fill="#1A3A4D"/>
+    <text x="733" y="237.5" class="mono" font-size="10" font-weight="700" fill="#34D399" text-anchor="middle">03</text>
+    <text x="754" y="230" class="mono" font-size="10" font-weight="700" fill="#34D399" letter-spacing="0.6">DATA &amp; VERIFICATION</text>
+    <text x="754" y="246.5" class="sans" font-size="12" font-weight="600" fill="#E6EDF3">MySQL · Payment APIs · PDF &amp; QR</text>
+    <rect x="1040" y="224" width="74" height="20" rx="4" fill="#0D1720" stroke="#233B4D" stroke-width="0.8"/>
+    <text x="1077" y="237.5" class="mono" font-size="9.5" font-weight="600" fill="#8B949E" text-anchor="middle">AUDIT LOG</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" stroke="#233B4D" stroke-width="1"/>
+</svg>

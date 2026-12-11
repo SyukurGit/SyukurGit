@@ -1,68 +1,57 @@
-<!-- =========================
-     MUHAMMAD SYUKUR
-     GitHub Profile README
-     syukur.dev
-========================= -->
+<!-- =========================================================================
+     Muhammad Syukur (@SyukurGit) · Editorial Engineering Profile
+     Aligned with syukur.dev & A76LABS design tokens (Dual-Theme SVG)
+========================================================================== -->
 
 <div align="center">
 
-<img
-src="https://drive.google.com/uc?export=view&id=1leilSJuvLsuZ4EbGcrrv6OlEOOHFkEGq"
-alt="Muhammad Syukur GitHub Banner"
-width="100%"
-/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-light.svg" width="100%" alt="Muhammad Syukur — Backend & Full-Stack Systems Engineer" />
+</picture>
 
 <br/><br/>
 
-# Muhammad Syukur
-
-### Information Technology Graduate · Backend-oriented Developer
-
 <p>
-  Building and maintaining applications for real operational needs —
-  from institutional systems to active personal projects.
-</p>
-
-<p>
-  <a href="https://syukur.dev">
-    <img
-      src="https://img.shields.io/badge/Portfolio-syukur.dev-111827?style=flat-square&logo=googlechrome&logoColor=white"
-      alt="Portfolio"
-    />
-  </a>
-  &nbsp;
-  <a href="https://github.com/SyukurGit">
-    <img
-      src="https://img.shields.io/badge/GitHub-SyukurGit-181717?style=flat-square&logo=github&logoColor=white"
-      alt="GitHub"
-    />
+  <a href="https://syukur.dev/en">
+    <img src="https://img.shields.io/badge/Portfolio-syukur.dev-112A3A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio — syukur.dev" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/mhdsyukur">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-mhdsyukur-0A66C2?style=flat-square&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
+    <img src="https://img.shields.io/badge/LinkedIn-mhdsyukur-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn — mhdsyukur" />
+  </a>
+  &nbsp;
+  <a href="https://www.a76labs.online">
+    <img src="https://img.shields.io/badge/Venture-A76LABS-2F6B8A?style=flat-square&logo=vercel&logoColor=white" alt="Venture — A76LABS" />
+  </a>
+  &nbsp;
+  <a href="mailto:syukurkursyu@gmail.com">
+    <img src="https://img.shields.io/badge/Email-syukurkursyu%40gmail.com-1A3A4D?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
-<sub>Banda Aceh, Indonesia</sub>
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
+  <img src="./assets/metrics-light.svg" width="100%" alt="Engineering Snapshot — Contributions, Production Systems, Access Control Research, IBM Full Stack" />
+</picture>
 
 </div>
 
----
+<br/>
 
-## About
+## Engineering Focus
 
-My experience has largely been shaped by building and maintaining applications used for real operational needs, both in institutional environments and through personal projects.
+Founder and Lead Engineer at **[A76LABS](https://www.a76labs.online)** based in Banda Aceh, Indonesia (`UTC+7`), holding a **B.Sc. (S.Kom.) in Information Technology** from **Ar-Raniry State Islamic University** (2022–2026, GPA `3.64 / 4.00`).
 
-I am particularly interested in the backend side of a system — how **data is managed, services are integrated, access is controlled, and applications remain maintainable in real use**.
-
-Currently, I continue to deepen my work in **backend development, system integration, and automation**, while expanding my skills in **Data Analysis**.
+My work centers on the reliability boundary of web software: **API design, multi-channel service integration, automated document/payment pipelines, and layered internal access control** built for real operational teams in **Go**, **Laravel**, **TypeScript**, and **MySQL**.
 
 ---
 
-## Selected Work
+## Selected Systems &amp; Products
 
 <table>
 <tr>
@@ -70,203 +59,122 @@ Currently, I continue to deepen my work in **backend development, system integra
 
 ### MoneyBot — Dompet Pintar
 
-<img
-src="https://img.shields.io/badge/ACTIVE-PRODUCT-238636?style=flat-square"
-alt="Active Product"
-/>
+<img src="https://img.shields.io/badge/ACTIVE_PRODUCT-A76LABS-26725A?style=flat-square" alt="Active Product — A76LABS" />
 
-Personal finance application combining a web dashboard, transaction management, reporting, and Telegram-based transaction input through a shared backend.
+Multi-channel personal finance platform uniting a Next.js dashboard, Go backend API, Excel reporting, account lifecycle controls, and conversational Telegram input through a unified ledger.
 
-**Go · Gin · REST API · MySQL**
+`Go` · `Gin` · `Next.js` · `TypeScript` · `MySQL` · `Telegram API`
 
-[Case Study ↗](https://syukur.dev/projects/moneybot-dompet-pintar)
- · 
-[Repository ↗](https://github.com/SyukurGit/be-moneybot)
+[Live App ↗](https://dompetpintar.a76labs.online) · [Telegram Bot ↗](https://t.me/DompetPintar_A76Labs_Bot) · [Case Study ↗](https://syukur.dev/en/projects/moneybot-dompet-pintar) · [Frontend Repo ↗](https://github.com/SyukurGit/fe_next)
 
 </td>
-
 <td width="50%" valign="top">
 
-### Library Fine & Clearance System
+### UIN Library Fine &amp; Clearance System
 
-<img
-src="https://img.shields.io/badge/LIVE-CAMPUS_SYSTEM-0969DA?style=flat-square"
-alt="Live Campus System"
-/>
+<img src="https://img.shields.io/badge/LIVE_PRODUCTION-UIN_LIBRARY-2F6B8A?style=flat-square" alt="Live Production — UIN Library" />
 
-Operational system integrating fine data, payment processing, automated clearance-letter generation, and QR-based verification.
+Operational university platform connecting campus fine APIs, Keycloak SSO, SEVIMA EdLink &amp; offline/online payment workflows, asynchronous queues, automated PDF clearance letters, and QR verification.
 
-**Laravel · MySQL · REST API · Access Control**
+`Laravel 11` · `Octane` · `Keycloak SSO` · `MySQL` · `PDF &amp; QR`
 
-[Case Study ↗](https://syukur.dev/projects/sistem-denda-perpustakaan-uin)
- · 
-[Repository ↗](https://github.com/SyukurGit/perpus-new)
+[Live System ↗](https://admin.opac.ar-raniry.ac.id/) · [Case Study ↗](https://syukur.dev/en/projects/sistem-denda-perpustakaan-uin) · [Source ↗](https://github.com/SyukurGit/perpus-new)
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### Graduate School Information System
+### DompetKu — RBAC · Least Privilege · JIT
 
-<img
-src="https://img.shields.io/badge/LIVE-INSTITUTIONAL_SYSTEM-0969DA?style=flat-square"
-alt="Live Institutional System"
-/>
+<img src="https://img.shields.io/badge/SECURITY_RESEARCH-19_OF_19_PASS-112A3A?style=flat-square" alt="Security Research — 19 of 19 Pass" />
 
-Institutional information system with a public portal and multi-role administration interface for the Graduate School of Ar-Raniry State Islamic University.
+Backend access-control prototype hardening sensitive internal wallet operations through three enforced boundaries: role-based routing, ticket-scoped Least Privilege (`assigned_cs_id`), and expiring Just-in-Time sessions.
 
-**Laravel · MySQL · Authentication · Multi-role**
+`Go` · `Gin` · `MySQL` · `Docker` · `Audit Logging`
 
-[Case Study ↗](https://syukur.dev/projects/pascasarjana-uin-ar-raniry)
+[Research Portal ↗](https://skripsi.syukur.dev/) · [Backend (Go) ↗](https://github.com/SyukurGit/backend-skripsi) · [Frontend (TS) ↗](https://github.com/SyukurGit/frontend-skripsi)
 
 </td>
-
 <td width="50%" valign="top">
 
-### Least Privilege & JIT Access
+### UIN Graduate School Information System
 
-<img
-src="https://img.shields.io/badge/UNDERGRADUATE-RESEARCH-6E7781?style=flat-square"
-alt="Undergraduate Research"
-/>
+<img src="https://img.shields.io/badge/LIVE_PRODUCTION-UIN_PASCA-2F6B8A?style=flat-square" alt="Live Production — UIN Postgraduate" />
 
-Backend prototype exploring internal access control for sensitive data and operations using RBAC, Least Privilege, and temporary Just-in-Time access.
+Public institutional portal and multi-role administration panel managing study programs, accreditation records, campus facilities, thesis-defense schedules, and editorial workflows with activity logs.
 
-**Go · Gin · MySQL · Docker · RBAC · LP/JIT**
+`Laravel` · `MySQL` · `Tailwind CSS` · `Multi-Role Auth`
 
-[Research ↗](https://syukur.dev/projects/lp-jit)
- · 
-[Repository ↗](https://github.com/SyukurGit/backend-skripsi)
+[Live Portal ↗](https://en.pps.ar-raniry.ac.id/) · [Case Study ↗](https://syukur.dev/en/projects/pascasarjana-uin-ar-raniry)
 
 </td>
 </tr>
 </table>
 
----
+<details>
+<summary><strong>More Notable Builds &amp; Open Engineering</strong></summary>
 
-## Technical Profile
+<br/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Project | Domain &amp; Stack | Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **A76LABS Platform** | TypeScript · Web Platform | Official venture site &amp; engineering showcase for A76LABS products | [Live ↗](https://www.a76labs.online) · [Repo ↗](https://github.com/SyukurGit/a76labs) |
+| **Tokenetic** | Python · Telegram Bot | Multi-API market data, news, volume, and order-book aggregator bot | [Bot ↗](https://t.me/Tokenetic_Bot) · [Case Study ↗](https://syukur.dev/en/projects/tokenetic) · [Repo ↗](https://github.com/SyukurGit/Bottrading-Utama) |
+| **Career Job Radar** | JavaScript · TypeScript · AI | Multi-portal job scanner &amp; AI CV matcher prioritized for Aceh &amp; remote roles | [Repo ↗](https://github.com/SyukurGit/career_job) |
+| **CASNHub 2026 &amp; CAT Tryout** | JavaScript · Web Apps | National CASN formation catalog &amp; BKN SKD CAT simulation tools | [CASNHub ↗](https://github.com/SyukurGit/casnhub-2026) · [CAT Tryout ↗](https://github.com/SyukurGit/cat-tryout) |
+| **Model Router &amp; Launchwire** | TypeScript · Agent Tooling | Failover free-model router &amp; pre-token protocol radar builds | [Router ↗](https://github.com/SyukurGit/free-model-aggregator-02) · [Launchwire ↗](https://github.com/SyukurGit/launchwire) |
 
-### Backend Development
-
-API development, authentication, business logic, and application data management.
-
-<sub><strong>Applied in:</strong> MoneyBot · Graduate School · Library System · LP/JIT</sub>
-
-</td>
-
-<td width="50%" valign="top">
-
-### System Integration
-
-Integration of external APIs and services into application workflows.
-
-<sub><strong>Applied in:</strong> MoneyBot · Library System</sub>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### Access Control & Security
-
-Authorization, role-based access, and access control for sensitive data and operations.
-
-<sub><strong>Applied in:</strong> Graduate School · Library System · LP/JIT</sub>
-
-</td>
-
-<td width="50%" valign="top">
-
-### Systems & Deployment
-
-Application maintenance, debugging, deployment, and operational support.
-
-<sub><strong>Applied in:</strong> ICT Center · MoneyBot · LP/JIT</sub>
-
-</td>
-</tr>
-</table>
+</details>
 
 ---
 
-## Stack & Tools
+## Experience &amp; Verified Credentials
+
+### Experience
+
+| Role | Organization | Period | Key Scope |
+| :--- | :--- | :--- | :--- |
+| **Founder &amp; Lead Engineer** | **[A76LABS](https://www.a76labs.online)** | Late 2025 – Present | Product architecture, full-stack delivery &amp; operation of *Dompet Pintar* |
+| **Full Stack Developer** *(Contract)* | **UPT Perpustakaan UIN Ar-Raniry** | Jun – Jul 2026 | Fine API sync, SEVIMA EdLink &amp; payment flows, PDF/QR clearance system |
+| **IT DevOps Systems &amp; App Intern** | **ICT Center — UIN Ar-Raniry** | Sep 2025 – Jan 2026 | University servers, database maintenance, internal features &amp; triage |
+| **Web Dev &amp; Digital Admin Intern** | **Graduate School — UIN Ar-Raniry** | Jun – Aug 2025 | Institutional portal development, content workflows &amp; admin operations |
+| **Laboratory Assistant** *(Part-Time)* | **UIN Ar-Raniry — Data Structures** | Nov 2024 | Guided programming practicals, data structure labs &amp; grading |
+
+### Education &amp; Certifications
+
+- **B.Sc. (S.Kom.) in Information Technology** — Ar-Raniry State Islamic University, Banda Aceh *(2022 – Sep 2026 · GPA `3.64 / 4.00`)* — [Undergraduate Thesis ↗](https://skripsi.syukur.dev/)
+- **[IBM Full Stack Software Developer (15 Courses)](https://www.coursera.org/account/accomplishments/professional-cert/KQJ9S12946YV)** — Cloud-native architecture, microservices, Docker &amp; Kubernetes *(Oct 2026)*
+- **Verified Modules:** [IBM Application Security for Developers &amp; DevOps](https://www.coursera.org/account/accomplishments/verify/EVGV5F88Q50L) · [IBM Microservices &amp; Serverless](https://www.coursera.org/account/accomplishments/verify/FEL2TGICC78Z) · [IBM Node.js &amp; Express](https://www.coursera.org/account/accomplishments/verify/YL4SLKI8DJPV) · [UC Irvine Getting Started with Go](https://www.coursera.org/account/accomplishments/verify/M0P80SK7W1B2)
+
+---
+
+## Architecture &amp; Stack Matrix
+
+| Domain | Core Technologies | Production Application |
+| :--- | :--- | :--- |
+| **Backend &amp; APIs** | `Go` · `Gin` · `PHP` · `Laravel 11` · `Octane` · `Node.js` · `Express` · `Python` | REST APIs, multi-channel webhooks, async queues, Excel/PDF engines |
+| **Frontend &amp; UI** | `TypeScript` · `Next.js` · `JavaScript` · `Tailwind CSS` · `Blade` | Finance dashboards, multi-role admin consoles, institutional portals |
+| **Security &amp; Integrations** | `RBAC` · `Least Privilege` · `JIT Access` · `Keycloak SSO` · `Payment APIs` · `QR` | Context-bound authorization, gateway reconciliation, signed clearance PDFs |
+| **Infrastructure &amp; Ops** | `MySQL` · `Docker` · `Linux` · `Git` · `GitHub Actions` | Containerized prototypes, automated workflows, production maintenance |
 
 <div align="center">
 
-<img
-src="https://skillicons.dev/icons?i=go,php,laravel,js,ts,tailwind,nodejs,html,css,mysql,docker,linux,git,github,vscode&perline=15"
-alt="Technology Stack"
-/>
+<br/>
 
-<br/><br/>
-
-<code>Gin</code>
-  <code>REST API</code>
-  <code>Authentication</code>
-  <code>Authorization</code>
-  <code>RBAC</code>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,php,laravel,nodejs,express,py,ts,js,nextjs,tailwind,mysql,docker,linux,git,githubactions&perline=15&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,php,laravel,nodejs,express,py,ts,js,nextjs,tailwind,mysql,docker,linux,git,githubactions&perline=15&theme=light" />
+  <img src="https://skillicons.dev/icons?i=go,php,laravel,nodejs,express,py,ts,js,nextjs,tailwind,mysql,docker,linux,git,githubactions&perline=15&theme=light" alt="Technology Stack" />
+</picture>
 
 </div>
 
 ---
 
-## Currently Exploring
-
-### Data Analysis
-
-Data processing · exploratory analysis · data visualization
-
----
-
-## GitHub Overview
+## Contribution Activity
 
 <div align="center">
-
-<p>
-  <a href="https://github.com/SyukurGit?tab=repositories">
-    <img
-      src="https://img.shields.io/github/stars/SyukurGit?style=for-the-badge&label=GitHub%20Stars&logo=github&logoColor=white"
-      alt="GitHub Stars"
-    />
-  </a>
-  <a href="https://github.com/SyukurGit?tab=repositories">
-    <img
-      src="https://img.shields.io/badge/Public%20Projects-View%20Repositories-111827?style=for-the-badge&logo=github&logoColor=white"
-      alt="Public Projects"
-    />
-  </a>
-</p>
-
-<br/>
-
-<img
-src="https://github-stats-extended.vercel.app/api?username=SyukurGit&show_icons=true&hide_border=true&rank_icon=github&theme=transparent"
-height="170"
-alt="Muhammad Syukur GitHub Stats"
-/>
-
-<img
-src="https://github-stats-extended.vercel.app/api/top-langs/?username=SyukurGit&layout=compact&hide_border=true&langs_count=6&theme=transparent"
-height="170"
-alt="Muhammad Syukur Top Languages"
-/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<p>
-  <strong>Contribution Activity</strong>
-</p>
 
 <picture>
   <source
@@ -284,59 +192,21 @@ alt="Muhammad Syukur Top Languages"
   />
 </picture>
 
-</div>
+<br/><br/>
 
-<br/>
-
-<div align="center">
-
-<img
- src="https://img.shields.io/github/commit-activity/y/SyukurGit/SyukurGit?style=flat-square&label=Profile%20Activity&logo=github&logoColor=white"
- alt="Profile Activity"
-/>
-
-<img
- src="https://img.shields.io/github/last-commit/SyukurGit/SyukurGit?style=flat-square&label=Last%20Profile%20Update&logo=github&logoColor=white"
- alt="Last Profile Update"
-/>
-
-</div>
-
-<br/>
-
-<sub>
-GitHub statistics reflect public activity and repository composition.
-Language statistics represent the composition of public repositories and are not a measure of proficiency.
-</sub>
-
----
-
-<div align="center">
-
-### Let's connect.
-
-Open to exchanging ideas, discussing technology, and exploring relevant collaborations and opportunities.
-
-<br/>
-
-<a href="https://syukur.dev">
-  <img
-    src="https://img.shields.io/badge/Visit-syukur.dev-111827?style=for-the-badge&logo=googlechrome&logoColor=white"
-    alt="Visit syukur.dev"
-  />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/mhdsyukur">
-  <img
-    src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-    alt="Connect on LinkedIn"
-  />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img src="./assets/footer-light.svg" width="100%" alt="Muhammad Syukur — Reliable backends. Clean interfaces." />
+</picture>
 
 <br/><br/>
 
-<sub>
-Banda Aceh, Indonesia · Muhammad Syukur
-</sub>
+<p>
+  <a href="https://syukur.dev/en">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mhdsyukur">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.a76labs.online">A76LABS</a> &nbsp;·&nbsp;
+  <a href="mailto:syukurkursyu@gmail.com">syukurkursyu@gmail.com</a>
+</p>
 
 </div>
