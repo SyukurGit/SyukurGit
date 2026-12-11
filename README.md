@@ -37,6 +37,13 @@ width="100%"
       alt="GitHub"
     />
   </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/mhdsyukur">
+    <img
+      src="https://img.shields.io/badge/LinkedIn-mhdsyukur-0A66C2?style=flat-square&logo=linkedin&logoColor=white"
+      alt="LinkedIn"
+    />
+  </a>
 </p>
 
 <sub>Banda Aceh, Indonesia</sub>
