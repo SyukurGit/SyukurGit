@@ -23,13 +23,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate custom-palette contribution snake SVGs
+      - name: Generate monochrome Apple-palette contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: SyukurGit
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_dots=#eef2f5,#dce7ec,#84b3c9,#2f6b8a,#112a3a&color_snake=#112a3a
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_dots=#161b22,#162633,#1f465e,#2f6b8a,#5fa8cc&color_snake=#34d399
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_dots=#ebedf0,#d2d2d7,#a1a1a6,#6e6e73,#1d1d1f&color_snake=#0066cc
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_dots=#1c1c1e,#2c2c2e,#48484a,#8e8e93,#f5f5f7&color_snake=#2997ff
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -41,19 +41,19 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Refresh dynamic engineering metrics SVGs
+      - name: Refresh dynamic engineering summary SVGs
         run: python3 scripts/generate_metrics.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit updated metrics SVGs if changed
+      - name: Commit updated activity SVGs if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet assets/metrics-dark.svg assets/metrics-light.svg; then
-            git add assets/metrics-dark.svg assets/metrics-light.svg
-            git commit -m "chore: refresh profile metrics [skip ci]"
+          if ! git diff --quiet assets/activity-dark.svg assets/activity-light.svg; then
+            git add assets/activity-dark.svg assets/activity-light.svg
+            git commit -m "chore: refresh profile activity summary [skip ci]"
             git push
           else
-            echo "Metrics SVGs are already up to date."
+            echo "Activity SVGs are already up to date."
           fi
