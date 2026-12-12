@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Muhammad Syukur — Backend and Full-Stack Software Engineer" />
+<img src="./assets/banner.svg" width="100%" alt="Muhammad Syukur — Software Engineer, Backend and Full-Stack" />
 
 <p align="center">
   <a href="https://syukur.dev/en"><img src="./assets/cta-portfolio.svg" height="40" alt="Visit Portfolio · syukur.dev" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/mhdsyukur"><img src="./assets/cta-linkedin.svg" height="40" alt="LinkedIn Profile" /></a>&nbsp;&nbsp;<a href="mailto:syukurkursyu@gmail.com"><img src="./assets/cta-email.svg" height="40" alt="Contact Email" /></a>
 </p>
 
-<img src="./assets/activity.svg" width="100%" alt="Muhammad Syukur — Engineering Metrics and Credentials" />
+<img src="./assets/activity.svg" width="100%" alt="Muhammad Syukur — Software Engineering Metrics and Credentials" />
 
 </div>
 
@@ -14,9 +14,9 @@
 
 ## About
 
-Information Technology graduate (**S.Kom.**, Ar-Raniry State Islamic University, GPA `3.64 / 4.00`) focused on backend engineering and production web systems in Banda Aceh, Indonesia.
+Software Engineer (**B.Sc. in Information Technology**, Ar-Raniry State Islamic University, GPA `3.64 / 4.00`) based in Banda Aceh, Indonesia, focused on designing and shipping reliable backend services and full-stack web applications.
 
-My work centers on how applications behave reliably in real operations: clean API boundaries, external service and payment integration, automated document generation, and layered internal access control using **Go**, **Laravel**, **TypeScript**, and **MySQL**.
+My engineering work covers the full software lifecycle — REST API architecture, third-party payment and SSO integrations, relational database modeling, asynchronous job queues, automated document pipelines, and maintainable frontend interfaces using **Go**, **TypeScript**, **Laravel**, and **MySQL**.
 
 ---
 
@@ -26,8 +26,8 @@ My work centers on how applications behave reliably in real operations: clean AP
 <tr>
 <td width="50%" valign="top">
 
-### MoneyBot — Dompet Pintar
-<sub><i>Active Product</i></sub>
+### MoneyBot — Personal Finance Platform
+<sub><i>Active Product · Full-Stack</i></sub>
 
 Personal cash-flow platform unifying a Next.js web dashboard, Go backend API, Excel reporting, account lifecycle controls, and conversational Telegram transaction input.
 
@@ -38,10 +38,10 @@ Personal cash-flow platform unifying a Next.js web dashboard, Go backend API, Ex
 </td>
 <td width="50%" valign="top">
 
-### Library Fine &amp; Clearance System
-<sub><i>Production · UIN Ar-Raniry</i></sub>
+### University Library Fine &amp; Clearance System
+<sub><i>Production · Higher Education</i></sub>
 
-Operational university system connecting campus fine APIs, Keycloak SSO, SEVIMA EdLink &amp; offline/online payments, asynchronous queues, automated PDF clearance letters, and QR verification.
+Operational university system connecting campus fine APIs, Keycloak SSO, SEVIMA EdLink and online/offline payment sync, async queues, automated PDF clearance letters, and QR verification.
 
 `Laravel 11` · `Octane` · `Keycloak SSO` · `MySQL` · `PDF & QR`
 
@@ -52,20 +52,8 @@ Operational university system connecting campus fine APIs, Keycloak SSO, SEVIMA 
 <tr>
 <td width="50%" valign="top">
 
-### DompetKu — Least Privilege &amp; JIT Access
-<sub><i>Research · 2026</i></sub>
-
-Three-layer internal access-control prototype enforcing JWT role separation, ticket-scoped Least Privilege (`assigned_cs_id`), and expiring Just-in-Time sessions across `19/19` verified test scenarios.
-
-`Go` · `Gin` · `MySQL` · `Docker` · `Audit Logging`
-
-[Research Portal ↗](https://skripsi.syukur.dev/) &nbsp;·&nbsp; [Backend ↗](https://github.com/SyukurGit/backend-skripsi) &nbsp;·&nbsp; [Frontend ↗](https://github.com/SyukurGit/frontend-skripsi)
-
-</td>
-<td width="50%" valign="top">
-
 ### Graduate School Information System
-<sub><i>Production · UIN Ar-Raniry</i></sub>
+<sub><i>Production · Higher Education</i></sub>
 
 Institutional academic portal and multi-role administration panel managing study programs, accreditation records, campus facilities, thesis-defense schedules, and activity logs.
 
@@ -74,20 +62,32 @@ Institutional academic portal and multi-role administration panel managing study
 [Live Portal ↗](https://en.pps.ar-raniry.ac.id/) &nbsp;·&nbsp; [Case Study ↗](https://syukur.dev/en/projects/pascasarjana-uin-ar-raniry)
 
 </td>
+<td width="50%" valign="top">
+
+### Scoped Internal Access-Control System
+<sub><i>Engineering Research · 2026</i></sub>
+
+Multi-tier Go backend and TypeScript web client enforcing role separation, ticket-scoped least privilege (`assigned_cs_id`), and expiring just-in-time administrative sessions across `19/19` test scenarios.
+
+`Go` · `Gin` · `TypeScript` · `MySQL` · `Docker`
+
+[Live Demo ↗](https://skripsi.syukur.dev/) &nbsp;·&nbsp; [Backend ↗](https://github.com/SyukurGit/backend-skripsi) &nbsp;·&nbsp; [Frontend ↗](https://github.com/SyukurGit/frontend-skripsi)
+
+</td>
 </tr>
 </table>
 
 <details>
-<summary>More projects</summary>
+<summary>More engineering projects</summary>
 
 <br/>
 
 | Project | Stack | Summary | Links |
 | :--- | :--- | :--- | :--- |
-| **Tokenetic** | Python · Telegram Bot | Multi-API market data, news, volume, and order-book aggregator bot | [Bot ↗](https://t.me/Tokenetic_Bot) · [Case Study ↗](https://syukur.dev/en/projects/tokenetic) · [Repo ↗](https://github.com/SyukurGit/Bottrading-Utama) |
-| **Career Job Radar** | JavaScript · TypeScript | Multi-portal job scanner and AI CV matcher for regional and remote roles | [Repo ↗](https://github.com/SyukurGit/career_job) |
-| **CASNHub 2026 &amp; CAT Tryout** | JavaScript · HTML · CSS | National CASN formation catalog and SKD CAT simulation app | [CASNHub ↗](https://github.com/SyukurGit/casnhub-2026) · [CAT Tryout ↗](https://github.com/SyukurGit/cat-tryout) |
-| **Model Router &amp; Launchwire** | TypeScript | Failover free-model router and pre-token protocol radar | [Router ↗](https://github.com/SyukurGit/free-model-aggregator-02) · [Launchwire ↗](https://github.com/SyukurGit/launchwire) |
+| **Tokenetic** | Python · Telegram Bot | Multi-API market data, news feed, trading volume, and order-book aggregator bot | [Bot ↗](https://t.me/Tokenetic_Bot) · [Case Study ↗](https://syukur.dev/en/projects/tokenetic) · [Repo ↗](https://github.com/SyukurGit/Bottrading-Utama) |
+| **Career Job Radar** | JavaScript · TypeScript | Multi-portal job scanner and AI-assisted resume matcher for regional and remote engineering roles | [Repo ↗](https://github.com/SyukurGit/career_job) |
+| **Civil-Service Exam Catalog &amp; Simulator** | JavaScript · HTML · CSS | Public formation directory and timed computer-assisted exam preparation app | [Directory ↗](https://github.com/SyukurGit/casnhub-2026) · [Simulator ↗](https://github.com/SyukurGit/cat-tryout) |
+| **Model Router &amp; Launchwire** | TypeScript | Multi-provider free-model failover router and pre-token protocol analytics radar | [Router ↗](https://github.com/SyukurGit/free-model-aggregator-02) · [Launchwire ↗](https://github.com/SyukurGit/launchwire) |
 
 </details>
 
@@ -97,14 +97,14 @@ Institutional academic portal and multi-role administration panel managing study
 
 | Role | Organization | Period | Scope |
 | :--- | :--- | :--- | :--- |
-| **Full Stack Developer** *(Contract)* | UPT Perpustakaan UIN Ar-Raniry | Jun – Jul 2026 | Fine API sync, SEVIMA EdLink &amp; payment workflows, PDF/QR clearance |
-| **IT DevOps Systems &amp; App Intern** | ICT Center — UIN Ar-Raniry | Sep 2025 – Jan 2026 | University servers, database maintenance, internal systems &amp; support |
-| **Web Dev &amp; Digital Admin Intern** | Graduate School — UIN Ar-Raniry | Jun – Aug 2025 | Institutional portal development, content workflows &amp; digital ops |
-| **Laboratory Assistant** *(Part-Time)* | UIN Ar-Raniry — Data Structures | Nov 2024 | Programming practicals, data structures lab guidance &amp; grading |
+| **Full Stack Developer** *(Contract)* | University Library — Ar-Raniry State Islamic University | Jun – Jul 2026 | Fine API sync, SEVIMA EdLink &amp; payment workflows, PDF/QR clearance automation |
+| **IT DevOps Systems &amp; App Intern** | ICT Center — Ar-Raniry State Islamic University | Sep 2025 – Jan 2026 | Server operations, relational database maintenance, internal web systems &amp; support |
+| **Web Dev &amp; Digital Admin Intern** | Graduate School — Ar-Raniry State Islamic University | Jun – Aug 2025 | Institutional portal engineering, content workflows &amp; digital operations |
+| **Laboratory Assistant** *(Part-Time)* | Department of Information Technology — Ar-Raniry State Islamic University | Nov 2024 | Data structures and programming practicals, student mentoring &amp; grading |
 
-- **B.Sc. (S.Kom.) in Information Technology** — Ar-Raniry State Islamic University, Banda Aceh *(2022 – Sep 2026 · GPA `3.64 / 4.00`)* · [Thesis ↗](https://skripsi.syukur.dev/)
+- **B.Sc. in Information Technology** — Ar-Raniry State Islamic University, Banda Aceh *(2022 – Sep 2026 · GPA `3.64 / 4.00`)* · [Research Portal ↗](https://skripsi.syukur.dev/)
 - **[IBM Full Stack Software Developer](https://www.coursera.org/account/accomplishments/professional-cert/KQJ9S12946YV)** *(15 Courses · Oct 2026)* — Cloud-native architecture, microservices, Docker &amp; Kubernetes
-- **Verified Courses:** [Application Security for Developers &amp; DevOps (IBM)](https://www.coursera.org/account/accomplishments/verify/EVGV5F88Q50L) · [Microservices &amp; Serverless (IBM)](https://www.coursera.org/account/accomplishments/verify/FEL2TGICC78Z) · [Node.js &amp; Express (IBM)](https://www.coursera.org/account/accomplishments/verify/YL4SLKI8DJPV) · [Getting Started with Go (UC Irvine)](https://www.coursera.org/account/accomplishments/verify/M0P80SK7W1B2)
+- **Verified Certificates:** [Application Security for Developers &amp; DevOps (IBM)](https://www.coursera.org/account/accomplishments/verify/EVGV5F88Q50L) · [Microservices &amp; Serverless (IBM)](https://www.coursera.org/account/accomplishments/verify/FEL2TGICC78Z) · [Node.js &amp; Express (IBM)](https://www.coursera.org/account/accomplishments/verify/YL4SLKI8DJPV) · [Getting Started with Go (UC Irvine)](https://www.coursera.org/account/accomplishments/verify/M0P80SK7W1B2)
 
 ---
 
@@ -112,10 +112,10 @@ Institutional academic portal and multi-role administration panel managing study
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Backend** | Go · Gin · PHP · Laravel 11 · Octane · Node.js · Express · Python |
-| **Frontend** | TypeScript · Next.js · JavaScript · Tailwind CSS · Blade |
-| **Data &amp; Security** | MySQL · RBAC · Least Privilege · Just-in-Time Access · Keycloak SSO · Payment APIs |
-| **Infrastructure** | Docker · Linux · Git · GitHub Actions |
+| **Backend &amp; APIs** | Go · Gin · PHP · Laravel 11 · Octane · Node.js · Express · Python · REST APIs |
+| **Frontend &amp; Web** | TypeScript · Next.js · React · JavaScript · Tailwind CSS · Blade |
+| **Data &amp; Integrations** | MySQL · Relational Schema Design · Async Queues · Payment Workflows · Keycloak SSO · Access Control |
+| **Infrastructure &amp; CI** | Docker · Linux · Git · GitHub Actions |
 
 ---
 
