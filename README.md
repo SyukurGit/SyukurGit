@@ -87,7 +87,6 @@ Multi-tier Go backend and TypeScript web client enforcing role separation, ticke
 | **Tokenetic** | Python · Telegram Bot | Multi-API market data, news feed, trading volume, and order-book aggregator bot | [Bot ↗](https://t.me/Tokenetic_Bot) · [Case Study ↗](https://syukur.dev/en/projects/tokenetic) · [Repo ↗](https://github.com/SyukurGit/Bottrading-Utama) |
 | **Career Job Radar** | JavaScript · TypeScript | Multi-portal job scanner and AI-assisted resume matcher for regional and remote engineering roles | [Repo ↗](https://github.com/SyukurGit/career_job) |
 | **Civil-Service Exam Catalog &amp; Simulator** | JavaScript · HTML · CSS | Public formation directory and timed computer-assisted exam preparation app | [Directory ↗](https://github.com/SyukurGit/casnhub-2026) · [Simulator ↗](https://github.com/SyukurGit/cat-tryout) |
-| **Model Router &amp; Launchwire** | TypeScript | Multi-provider free-model failover router and pre-token protocol analytics radar | [Router ↗](https://github.com/SyukurGit/free-model-aggregator-02) · [Launchwire ↗](https://github.com/SyukurGit/launchwire) |
 
 </details>
 
